@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hoist — paste-once pride flag embeds</title>
+<meta name="description" content="Generate a small, self-contained pride flag embed for your website. No CDN, no JavaScript, no tracking — paste once and it works forever.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <p class="brand"><strong>Hoist</strong> — a small flag for your website</p>
+  <nav><a href="about.html">What the badge means</a></nav>
+</header>
+
+<main>
+  <h1>Make your badge</h1>
+  <p class="lede">Pick a flag, copy the snippet, paste it into your site.
+  The embed is plain inline SVG: no scripts, no tracking, no requests back
+  to us — it keeps working even if Hoist disappears.</p>
+
+  <noscript>
+    <p class="error">The generator needs JavaScript to assemble your snippet.
+    Nothing here tracks you — the script only builds the markup in your
+    browser.</p>
+  </noscript>
+
+  <div class="generator">
+    <form id="controls">
+      <div class="field">
+        <label for="flag">Flag</label>
+        <select id="flag" name="flag"></select>
+      </div>
+
+      <fieldset class="sizes">
+        <legend>Size</legend>
+        <label><input type="radio" name="size" value="xs"> XS (18&nbsp;px)</label>
+        <label><input type="radio" name="size" value="s"> S (24&nbsp;px)</label>
+        <label><input type="radio" name="size" value="m" checked> M (32&nbsp;px)</label>
+        <label><input type="radio" name="size" value="l"> L (48&nbsp;px)</label>
+        <label><input type="radio" name="size" value="xl"> XL (64&nbsp;px)</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Link</legend>
+        <label><input type="checkbox" id="link-on" name="link-on">
+          Link the flag (URL below)</label>
+        <div class="field">
+          <label for="link-url">Link target</label>
+          <input type="url" id="link-url" name="link-url" disabled
+                 placeholder="default: the Hoist explainer page">
+          <p class="hint">Pointing this at your own inclusion or safety
+          statement is encouraged.</p>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label for="label">Hover message (optional)</label>
+        <input type="text" id="label" name="label"
+               placeholder="e.g. all are welcome here">
+        <p class="hint">Shown as a tooltip on hover, and read out by screen
+        readers after the flag&rsquo;s name. Leave blank for none.</p>
+      </div>
+    </form>
+
+    <div class="result">
+      <section class="preview" aria-label="Preview">
+        <h2>Preview</h2>
+        <div class="swatches">
+          <figure>
+            <div class="swatch swatch-light" aria-hidden="true"></div>
+            <figcaption>On white</figcaption>
+          </figure>
+          <figure>
+            <div class="swatch swatch-dark" aria-hidden="true"></div>
+            <figcaption>On black</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="output-section">
+        <h2><label for="output">Your snippet</label></h2>
+        <textarea id="output" readonly rows="7" spellcheck="false"
+                  aria-describedby="charcount"></textarea>
+        <div class="output-actions">
+          <button type="button" id="copy">Copy snippet</button>
+          <output id="charcount"></output>
+        </div>
+        <p id="copy-status" role="status" aria-live="polite"></p>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p><a href="about.html">What the badge means</a> ·
+     code <a href="https://opensource.org/license/mit">MIT</a> ·
+     flag artwork has <a href="about.html#licensing">its own licensing</a></p>
+</footer>
+
+<script src="generator.js" defer></script>
+</body>
+</html>

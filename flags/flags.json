@@ -1,0 +1,125 @@
+{
+  "hoistVersion": 1,
+  "flags": [
+    {
+      "slug": "progress",
+      "name": "Progress Pride",
+      "designer": "Daniel Quasar",
+      "year": 2018,
+      "file": "progress.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:LGBTQ%2B_rainbow_flag_Quasar_%22Progress%22_variant.svg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/LGBTQ%2B_rainbow_flag_Quasar_%22Progress%22_variant.svg",
+      "license": "File: public domain (simple geometry). Design: distributed by Daniel Quasar under CC BY-NC-SA 4.0.",
+      "retrieved": "2026-06-12",
+      "anchor": "#progress"
+    },
+    {
+      "slug": "progress-intersex",
+      "name": "Intersex-inclusive Progress",
+      "designer": "Valentino Vecchietti",
+      "year": 2021,
+      "file": "progress-intersex.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Intersex-inclusive_pride_flag.svg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/Intersex-inclusive_pride_flag.svg",
+      "license": "CC0",
+      "retrieved": "2026-06-12",
+      "anchor": "#progress-intersex"
+    },
+    {
+      "slug": "rainbow",
+      "name": "Rainbow (six-stripe)",
+      "designer": "Gilbert Baker",
+      "year": 1978,
+      "file": "rainbow.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Gay_Pride_Flag.svg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Gay_Pride_Flag.svg",
+      "license": "Copyrighted free use",
+      "retrieved": "2026-06-12",
+      "anchor": "#rainbow"
+    },
+    {
+      "slug": "transgender",
+      "name": "Transgender",
+      "designer": "Monica Helms",
+      "year": 1999,
+      "file": "transgender.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Transgender_Pride_flag.svg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Transgender_Pride_flag.svg",
+      "license": "Public domain",
+      "retrieved": "2026-06-12",
+      "anchor": "#transgender"
+    },
+    {
+      "slug": "bisexual",
+      "name": "Bisexual",
+      "designer": "Michael Page",
+      "year": 1998,
+      "file": "bisexual.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bisexual_Pride_Flag.svg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Bisexual_Pride_Flag.svg",
+      "license": "Public domain",
+      "retrieved": "2026-06-12",
+      "anchor": "#bisexual"
+    },
+    {
+      "slug": "pansexual",
+      "name": "Pansexual",
+      "designer": "Jasper V.",
+      "year": 2010,
+      "file": "pansexual.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pansexuality_Pride_Flag.svg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Pansexuality_Pride_Flag.svg",
+      "license": "Public domain",
+      "retrieved": "2026-06-12",
+      "anchor": "#pansexual"
+    },
+    {
+      "slug": "lesbian",
+      "name": "Lesbian (five-stripe)",
+      "designer": "Emily Gwen",
+      "year": 2018,
+      "file": "lesbian.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lesbian_Pride_Flag_2019.svg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Lesbian_Pride_Flag_2019.svg",
+      "license": "Public domain",
+      "retrieved": "2026-06-12",
+      "anchor": "#lesbian"
+    },
+    {
+      "slug": "nonbinary",
+      "name": "Non-binary",
+      "designer": "Kye Rowan",
+      "year": 2014,
+      "file": "nonbinary.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nonbinary_flag.svg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Nonbinary_flag.svg",
+      "license": "Public domain",
+      "retrieved": "2026-06-12",
+      "anchor": "#nonbinary"
+    },
+    {
+      "slug": "asexual",
+      "name": "Asexual",
+      "designer": "AVEN community (user standup)",
+      "year": 2010,
+      "file": "asexual.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Asexual_Pride_Flag.svg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Asexual_Pride_Flag.svg",
+      "license": "Public domain",
+      "retrieved": "2026-06-12",
+      "anchor": "#asexual"
+    },
+    {
+      "slug": "intersex",
+      "name": "Intersex",
+      "designer": "Morgan Carpenter",
+      "year": 2013,
+      "file": "intersex.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Intersex_Pride_Flag.svg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Intersex_Pride_Flag.svg",
+      "license": "Public domain",
+      "retrieved": "2026-06-12",
+      "anchor": "#intersex"
+    }
+  ]
+}
