@@ -185,6 +185,8 @@ button:hover { filter: brightness(1.12); }
 
 .license-line { font-size: 0.85rem; color: var(--muted); }
 
+.flags-cta { margin-top: 1.2rem; }
+
 table { border-collapse: collapse; }
 
 th, td {
