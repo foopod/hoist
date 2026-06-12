@@ -26,6 +26,7 @@ export async function loadGenerator() {
     document: undefined,
   };
   vm.createContext(sandbox);
-  vm.runInContext(src + "\nthis.api = { loadFlag, buildSnippet };", sandbox);
+  vm.runInContext(
+    src + "\nthis.api = { loadFlag, buildSnippet, EXPLAINER_URL };", sandbox);
   return sandbox.api;
 }

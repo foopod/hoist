@@ -7,7 +7,7 @@
 
 import { loadGenerator } from "./load-generator.mjs";
 
-const { loadFlag, buildSnippet } = await loadGenerator();
+const { loadFlag, buildSnippet, EXPLAINER_URL } = await loadGenerator();
 
 // Display names as they appear in flags.json (the generator passes these in).
 const NAMES = { transgender: "Transgender", progress: "Progress Pride" };
@@ -24,8 +24,9 @@ const cases = [
     state: { slug: "transgender", size: "l", linkOn: true, url: "", label: "" },
     expected:
       '<!-- hoist v1 / transgender -->' +
-      '<a href="https://USER.github.io/hoist/about.html"' +
-      ' aria-label="Transgender flag"' +
+      `<a href="${EXPLAINER_URL}"` +
+      ' target="_blank" rel="noopener noreferrer"' +
+      ' aria-label="Transgender flag (opens in a new tab)"' +
       ' style="display:inline-block;line-height:0;vertical-align:middle">' +
       '<svg xmlns="http://www.w3.org/2000/svg" width="80" height="48"' +
       ' viewBox="0 0 800 480" preserveAspectRatio="xMidYMid meet"' +
@@ -66,7 +67,8 @@ const cases = [
     expected:
       '<!-- hoist v1 / transgender -->' +
       '<a href="https://example.com/?a=1&amp;b=2"' +
-      ' aria-label="Transgender flag — Safe &quot;space&quot; &amp; more &lt;3"' +
+      ' target="_blank" rel="noopener noreferrer"' +
+      ' aria-label="Transgender flag (opens in a new tab) — Safe &quot;space&quot; &amp; more &lt;3"' +
       ' title="Safe &quot;space&quot; &amp; more &lt;3"' +
       ' style="display:inline-block;line-height:0;vertical-align:middle">' +
       '<svg xmlns="http://www.w3.org/2000/svg" width="40" height="24"' +

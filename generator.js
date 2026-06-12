@@ -73,10 +73,13 @@ function buildSnippet(state, flag) {
   const { w, h } = SIZES[state.size];
   // tip: the optional message. Shown to sighted users as a hover tooltip
   // (title / <title>, message alone — they never see the flag name), and
-  // folded into the accessible name so screen-reader users reliably hear it
-  // after the flag name rather than relying on description verbosity.
+  // folded into the accessible name so screen-reader users reliably hear it.
+  // The linked badge also notes "(opens in a new tab)" in its name, since
+  // screen readers don't announce target="_blank" on their own.
   const tip = state.label.trim();
-  const name = `${flag.name} flag${tip ? ` — ${tip}` : ""}`;
+  const message = tip ? ` — ${tip}` : "";
+  const name = `${flag.name} flag${message}`;
+  const linkName = `${flag.name} flag (opens in a new tab)${message}`;
   const comment = `<!-- hoist ${VERSION} / ${state.slug} -->`;
   const svgOpen =
     `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}"` +
@@ -85,8 +88,12 @@ function buildSnippet(state, flag) {
   if (state.linkOn) {
     const url = state.url.trim() || EXPLAINER_URL;
     const title = tip ? ` title="${escapeAttr(tip)}"` : "";
-    return `${comment}<a href="${escapeAttr(url)}"` +
-      ` aria-label="${escapeAttr(name)}"${title}` +
+    // Open in a new tab: the badge lives on someone else's page, so a click
+    // shouldn't navigate the visitor away from it. noopener guards against
+    // reverse-tabnabbing; noreferrer also keeps the destination from learning
+    // which site the visitor came from (in keeping with the no-tracking ethos).
+    return `${comment}<a href="${escapeAttr(url)}" target="_blank" rel="noopener noreferrer"` +
+      ` aria-label="${escapeAttr(linkName)}"${title}` +
       ` style="display:inline-block;line-height:0;vertical-align:middle">` +
       `${svgOpen} aria-hidden="true" focusable="false">${flag.inner}</svg></a>`;
   }
